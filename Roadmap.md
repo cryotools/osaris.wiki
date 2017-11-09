@@ -1,17 +1,17 @@
-# Version 0.4
+## Version 0.4
 - Automatic clean up
 - Other sensors (?)
 
-# Version 0.3
+## Version 0.3
 - HTML reports (optional conversion to PDF)
 - Cut DEM to scene extent (-> Ziyadin)
 
 
-# Version 0.2
+## Version 0.2
 - Single master pair processing
 - SLURM jobs to extract Sentinel files 
 
-# Version 0.1 [check]
+## Version 0.1 [check]
 - Pair-wise processing
 - Log files
 - 
