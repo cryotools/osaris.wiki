@@ -8,7 +8,7 @@
 - Cut DEM to scene extent (-> Ziyadin)
 
 
-## Version 0.2
+## Version 0.2 [check]
 - Single master pair processing
 - SLURM jobs to extract Sentinel files 
 
