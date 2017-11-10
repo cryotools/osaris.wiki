@@ -4,6 +4,7 @@
 
 ## Version 0.3
 - HTML reports (optional conversion to PDF)
+- Cut output to geographic coordinates
 - Cut DEM to scene extent (-> Ziyadin)
 
 
