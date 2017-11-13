@@ -1,3 +1,6 @@
+## Version 0.5
+- Crop unused bursts
+
 ## Version 0.4
 - Automatic clean up
 - Other sensors (?)
