@@ -1,11 +1,23 @@
 ## Future
-- HTML reports (optional conversion to PDF)
+- Other sensors
+
+## Version 0.7
+- Cross-polarization interferograms
+
+## Version 0.6
+- Cut DEM to scene extent (-> Ziyadin)
 - Cut output to geographic coordinates
-- Other sensors (?)
+- HTML/PDF summaries with mini-maps
+
+## Version 0.5
+- Modules and hooks implementation
+- Module ping
+- Module simple_psi
+- Module homogenize_intfs
+- Module timeseries_xy
 
 ## Version 0.4
 - Crop unused bursts
-- Cut DEM to scene extent (-> Ziyadin)
 
 ## Version 0.3
 - Automatic clean up
