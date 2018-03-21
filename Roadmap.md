@@ -3,11 +3,12 @@
 
 ## Version 0.7
 - Cross-polarization interferograms
+- Cut DEM to scene extent (-> Ziyadin)
 
 ## Version 0.6
-- Cut DEM to scene extent (-> Ziyadin)
+- Summary statistics for output grids
 - Cut output to geographic coordinates
-- HTML/PDF summaries with mini-maps
+- PDF summaries with mini-maps
 
 ## Version 0.5
 - Modules and hooks implementation
