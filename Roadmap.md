@@ -4,10 +4,11 @@
 ## Version 0.7
 - Cross-polarization interferograms
 - Cut DEM to scene extent (-> Ziyadin)
+- Cut output to geographic coordinates
+- Implement GACOS correction for tropospheric delays
 
 ## Version 0.6
 - Summary statistics for output grids
-- Cut output to geographic coordinates
 - PDF summaries with mini-maps
 
 ## Version 0.5
