@@ -6,6 +6,7 @@
 - Cut DEM to scene extent (-> Ziyadin)
 - Cut output to geographic coordinates
 - Implement GACOS correction for tropospheric delays
+- Mask grids by threshold
 
 ## Version 0.6
 - Summary statistics for output grids
