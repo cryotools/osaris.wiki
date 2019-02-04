@@ -1,6 +1,9 @@
 ## Future
 - Other sensors
 
+## Version 0.9
+- Implement processing of ascending and descending orbit scenes in one run
+
 ## Version 0.8
 - Automatic detection of relevant swaths
 - Cross-polarization interferograms
