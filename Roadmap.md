@@ -1,9 +1,12 @@
 ## Future
 - Other sensors
 
-## Version 0.7
+## Version 0.8
+- Automatic detection of relevant swaths
 - Cross-polarization interferograms
 - Cut DEM to scene extent (-> Ziyadin)
+
+## Version 0.7
 - Cut output to geographic coordinates
 - Implement GACOS correction for tropospheric delays
 - Mask grids by threshold
